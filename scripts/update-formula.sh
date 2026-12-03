@@ -11,6 +11,7 @@
 # from the GitHub release, creating a branch, committing, and opening a PR.
 
 set -euo pipefail
+shopt -s inherit_errexit
 
 FORMULA="${1:-}"
 VERSION="${2:-}"
