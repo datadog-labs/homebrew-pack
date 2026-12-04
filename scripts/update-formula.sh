@@ -11,6 +11,7 @@
 # from the GitHub release, creating a branch, committing, and opening a PR.
 
 set -euo pipefail
+shopt -s inherit_errexit
 
 FORMULA="${1:-}"
 VERSION="${2:-}"
@@ -42,7 +43,8 @@ echo "Updating ${FORMULA} to v${VERSION} from ${REPO}..."
 # Fetch checksums from the release
 CHECKSUMS=$(gh release download "v${VERSION}" --repo "${REPO}" --pattern '*checksums.txt' --output -)
 
-get_sha() {
+get_sha()
+{
   local filename="$1"
   # use awk exact match to avoid matching .sbom.json variants
   echo "${CHECKSUMS}" | awk -v f="${filename}" '$2 == f {print $1}'
