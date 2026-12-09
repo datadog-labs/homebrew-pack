@@ -12,23 +12,23 @@ class Bits < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/datadog-labs/bits-cli/releases/download/v0.0.15/bits_0.0.15_darwin_arm64.tar.gz"
-      sha256 "1c50d98588a625370a6060ccc14e75d450af4a7f86fa57ecc38964ae467946ad"
+      url "https://github.com/datadog-labs/bits-cli/releases/download/v0.0.16/bits_0.0.16_darwin_arm64.tar.gz"
+      sha256 "eb7772d7cd98d76ba37718a366290b718f8dced317032d04ecd233186640c7f2"
     end
     on_intel do
-      url "https://github.com/datadog-labs/bits-cli/releases/download/v0.0.15/bits_0.0.15_darwin_amd64.tar.gz"
-      sha256 "221854203b66205d4d2ff269b226f885fc09ff5a38a1afa83c46d9e8088324f9"
+      url "https://github.com/datadog-labs/bits-cli/releases/download/v0.0.16/bits_0.0.16_darwin_amd64.tar.gz"
+      sha256 "e949ebffc8e58abdf270e41d3fd5dbc8cc949fc048f7dbbc3c22e7eedc3fbd1d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/datadog-labs/bits-cli/releases/download/v0.0.15/bits_0.0.15_linux_arm64.tar.gz"
-      sha256 "75fe3bb3287f35f6e36cf762eec8f7efda4056b77bd4742a0c7b519fce7eea75"
+      url "https://github.com/datadog-labs/bits-cli/releases/download/v0.0.16/bits_0.0.16_linux_arm64.tar.gz"
+      sha256 "e586f83825feefe5b1a9fa43cdc1090b9c06e8acd9cfa7577b8d3acf17f4be30"
     end
     on_intel do
-      url "https://github.com/datadog-labs/bits-cli/releases/download/v0.0.15/bits_0.0.15_linux_amd64.tar.gz"
-      sha256 "ca19835c640d2f2a9b7d06d81d248b7ce28285898d7624fa30dc8ed76f5aff42"
+      url "https://github.com/datadog-labs/bits-cli/releases/download/v0.0.16/bits_0.0.16_linux_amd64.tar.gz"
+      sha256 "6330b8be361a0bbf14c6fc52fc84cd03b2a77df78e7c604e1cdb38f0f7445d7b"
     end
   end
 
